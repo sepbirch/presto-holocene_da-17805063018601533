@@ -39,7 +39,7 @@ presto_config:
   prior_mean_always_0:
     value: 'False'
   prior_window:
-    value: '5200'
+    value: '2000'
   proxy_datasets_to_assimilate:
     value: '[''temp12k'']'
   reconstruction_type:
